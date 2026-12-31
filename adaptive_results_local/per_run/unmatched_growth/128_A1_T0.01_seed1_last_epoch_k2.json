@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 128,
+  "method": "ranking",
+  "label": "A1_T0.01_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.335,
+  "n_lp_solves": {
+    "mean": 7.141666666666667,
+    "std": 1.8004436181736496,
+    "min": 4.0,
+    "max": 18.0
+  },
+  "column_rounds": {
+    "mean": 6.141666666666667,
+    "std": 1.8004436181736496,
+    "min": 3.0,
+    "max": 17.0
+  },
+  "final_edges_over_n": {
+    "mean": 9.1459,
+    "std": 1.4669303062290768,
+    "min": 5.74,
+    "max": 14.53
+  },
+  "edges_added_total": {
+    "mean": 254.36833333333334,
+    "std": 39.310804247122135,
+    "min": 151.0,
+    "max": 392.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1963,
+  "starting_n_components": {
+    "mean": 1.4016666666666666,
+    "std": 0.6112805320709052,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.06621130550694372,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 9953,
+  "repair_steps": {
+    "mean": 58.915,
+    "std": 27.528974584365955,
+    "min": 5.0,
+    "max": 160.0
+  },
+  "edges_added_repair": {
+    "mean": 345.88666666666666,
+    "std": 136.36447663848855,
+    "min": 20.0,
+    "max": 813.0
+  },
+  "n_matching_calls": {
+    "mean": 59.915,
+    "std": 27.528974584365955,
+    "min": 6.0,
+    "max": 161.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.602216666666666,
+    "std": 1.3974667269940833,
+    "min": 3.21,
+    "max": 11.51
+  },
+  "wall_time_sec": {
+    "mean": 0.09862675430146434,
+    "std": 0.025712643347591484,
+    "min": 0.035982083005364984,
+    "max": 0.2311098329955712
+  }
+}

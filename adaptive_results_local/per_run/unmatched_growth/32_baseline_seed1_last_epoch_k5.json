@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 32,
+  "method": "baseline",
+  "label": "baseline_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.5116666666666667,
+  "n_lp_solves": {
+    "mean": 4.983333333333333,
+    "std": 1.4211693151142204,
+    "min": 2.0,
+    "max": 12.0
+  },
+  "column_rounds": {
+    "mean": 3.9833333333333334,
+    "std": 1.4211693151142204,
+    "min": 1.0,
+    "max": 11.0
+  },
+  "final_edges_over_n": {
+    "mean": 10.464383333333334,
+    "std": 1.5232701510420124,
+    "min": 7.19,
+    "max": 16.87
+  },
+  "edges_added_total": {
+    "mean": 108.69833333333334,
+    "std": 39.39180114214406,
+    "min": 9.0,
+    "max": 255.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1261,
+  "starting_n_components": {
+    "mean": 1.6,
+    "std": 0.6454972243679029,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.07315311563883535,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 4504,
+  "repair_steps": {
+    "mean": 48.605,
+    "std": 29.131637584134083,
+    "min": 0.0,
+    "max": 146.0
+  },
+  "edges_added_repair": {
+    "mean": 180.22833333333332,
+    "std": 118.56689896659842,
+    "min": 0.0,
+    "max": 666.0
+  },
+  "n_matching_calls": {
+    "mean": 49.605,
+    "std": 29.131637584134083,
+    "min": 1.0,
+    "max": 147.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 9.3774,
+    "std": 1.2751781208913522,
+    "min": 7.07,
+    "max": 14.97
+  },
+  "wall_time_sec": {
+    "mean": 0.08390847173473351,
+    "std": 0.02857477701790489,
+    "min": 0.019274916994618252,
+    "max": 0.22020054099266417
+  }
+}

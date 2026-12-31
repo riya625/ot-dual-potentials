@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 5,
+  "method": "baseline",
+  "label": "baseline_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.5983333333333334,
+  "n_lp_solves": {
+    "mean": 5.318333333333333,
+    "std": 1.001830269501221,
+    "min": 3.0,
+    "max": 9.0
+  },
+  "column_rounds": {
+    "mean": 4.318333333333333,
+    "std": 1.001830269501221,
+    "min": 2.0,
+    "max": 8.0
+  },
+  "final_edges_over_n": {
+    "mean": 7.194016666666666,
+    "std": 1.190628559370591,
+    "min": 4.77,
+    "max": 11.77
+  },
+  "edges_added_total": {
+    "mean": 207.23833333333334,
+    "std": 36.23651285497667,
+    "min": 117.0,
+    "max": 334.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1021,
+  "starting_n_components": {
+    "mean": 1.755,
+    "std": 0.7152913159452354,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "mean_frac_added_edges_used": 0.07096299213807526,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 8700,
+  "repair_steps": {
+    "mean": 53.555,
+    "std": 31.264255015379252,
+    "min": 2.0,
+    "max": 163.0
+  },
+  "edges_added_repair": {
+    "mean": 219.21833333333333,
+    "std": 104.75061175901976,
+    "min": 18.0,
+    "max": 586.0
+  },
+  "n_matching_calls": {
+    "mean": 54.555,
+    "std": 31.264255015379252,
+    "min": 3.0,
+    "max": 164.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 5.1216333333333335,
+    "std": 1.0888689845686466,
+    "min": 3.0,
+    "max": 8.95
+  },
+  "wall_time_sec": {
+    "mean": 0.0715005100636093,
+    "std": 0.020020843364362426,
+    "min": 0.02819912500854116,
+    "max": 0.21019300000625663
+  }
+}

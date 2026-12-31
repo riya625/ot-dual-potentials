@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 64,
+  "method": "ranking",
+  "label": "A1_T0.02_seed0",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.19166666666666668,
+  "n_lp_solves": {
+    "mean": 2.6966666666666668,
+    "std": 0.9387876342508044,
+    "min": 1.0,
+    "max": 6.0
+  },
+  "column_rounds": {
+    "mean": 1.6966666666666668,
+    "std": 0.9387876342508044,
+    "min": 0.0,
+    "max": 5.0
+  },
+  "final_edges_over_n": {
+    "mean": 14.556016666666668,
+    "std": 0.6764519936567726,
+    "min": 13.25,
+    "max": 18.04
+  },
+  "edges_added_total": {
+    "mean": 19.04,
+    "std": 23.757491450066862,
+    "min": 0.0,
+    "max": 146.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 524,
+  "starting_n_components": {
+    "mean": 1.2116666666666667,
+    "std": 0.45482292036449623,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.13826439209978153,
+  "n_instances_with_edges_added": 567,
+  "total_edges_added_used_in_final_support": 993,
+  "repair_steps": {
+    "mean": 0.645,
+    "std": 0.5375639496841282,
+    "min": 0.0,
+    "max": 3.0
+  },
+  "edges_added_repair": {
+    "mean": 60.35666666666667,
+    "std": 51.91389783948888,
+    "min": 0.0,
+    "max": 319.0
+  },
+  "n_matching_calls": {
+    "mean": 1.645,
+    "std": 0.5375639496841282,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 14.365616666666664,
+    "std": 0.6170696500846201,
+    "min": 13.11,
+    "max": 17.15
+  },
+  "wall_time_sec": {
+    "mean": 0.03827317618493301,
+    "std": 0.01607337562737776,
+    "min": 0.010480500000994653,
+    "max": 0.10682470801111776
+  }
+}

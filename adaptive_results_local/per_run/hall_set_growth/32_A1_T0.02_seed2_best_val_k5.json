@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 32,
+  "method": "ranking",
+  "label": "A1_T0.02_seed2",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.17333333333333334,
+  "n_lp_solves": {
+    "mean": 4.556666666666667,
+    "std": 1.3736043421920627,
+    "min": 2.0,
+    "max": 10.0
+  },
+  "column_rounds": {
+    "mean": 3.5566666666666666,
+    "std": 1.3736043421920627,
+    "min": 1.0,
+    "max": 9.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.457083333333333,
+    "std": 0.6705758667410836,
+    "min": 7.11,
+    "max": 10.63
+  },
+  "edges_added_total": {
+    "mean": 57.92166666666667,
+    "std": 33.51962903368048,
+    "min": 4.0,
+    "max": 173.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1334,
+  "starting_n_components": {
+    "mean": 1.1816666666666666,
+    "std": 0.4066086024121422,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.07995940260250535,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 2352,
+  "repair_steps": {
+    "mean": 0.73,
+    "std": 0.5631163290120434,
+    "min": 0.0,
+    "max": 3.0
+  },
+  "edges_added_repair": {
+    "mean": 65.93,
+    "std": 51.82751939526594,
+    "min": 0.0,
+    "max": 241.0
+  },
+  "n_matching_calls": {
+    "mean": 1.73,
+    "std": 0.5631163290120434,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 7.877866666666666,
+    "std": 0.5547288667047674,
+    "min": 6.94,
+    "max": 9.9
+  },
+  "wall_time_sec": {
+    "mean": 0.044738139175339406,
+    "std": 0.01358942767550173,
+    "min": 0.017275541002163664,
+    "max": 0.11287533299764618
+  }
+}

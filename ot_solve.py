@@ -51,6 +51,7 @@ def solve_instance(X, Y):
         "v": np.asarray(v),
         "pi": np.asarray(res.plan),
         "cost": float(res.value),
+        "status": res.status,  # additive: e.g. "Converged" -- lets callers check solver convergence
     }
 
 

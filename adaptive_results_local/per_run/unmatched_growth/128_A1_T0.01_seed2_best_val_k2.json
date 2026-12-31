@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 128,
+  "method": "ranking",
+  "label": "A1_T0.01_seed2",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.3283333333333333,
+  "n_lp_solves": {
+    "mean": 7.03,
+    "std": 1.8364186160386562,
+    "min": 4.0,
+    "max": 16.0
+  },
+  "column_rounds": {
+    "mean": 6.03,
+    "std": 1.8364186160386562,
+    "min": 3.0,
+    "max": 15.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.9207,
+    "std": 1.6336062897773136,
+    "min": 5.37,
+    "max": 17.88
+  },
+  "edges_added_total": {
+    "mean": 251.89833333333334,
+    "std": 38.08422241850583,
+    "min": 148.0,
+    "max": 368.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1920,
+  "starting_n_components": {
+    "mean": 1.37,
+    "std": 0.5625240735589307,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.06529599493224761,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 9713,
+  "repair_steps": {
+    "mean": 58.70333333333333,
+    "std": 29.367078884734557,
+    "min": 4.0,
+    "max": 182.0
+  },
+  "edges_added_repair": {
+    "mean": 326.3933333333333,
+    "std": 153.7118471541981,
+    "min": 16.0,
+    "max": 1186.0
+  },
+  "n_matching_calls": {
+    "mean": 59.70333333333333,
+    "std": 29.367078884734557,
+    "min": 5.0,
+    "max": 183.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.401716666666666,
+    "std": 1.5850923904898697,
+    "min": 3.13,
+    "max": 15.38
+  },
+  "wall_time_sec": {
+    "mean": 0.09729638143314029,
+    "std": 0.025874932260936827,
+    "min": 0.03750670798763167,
+    "max": 0.2284247920033522
+  }
+}

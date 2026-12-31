@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 5,
+  "method": "ranking",
+  "label": "A1_T0.03_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.7233333333333334,
+  "n_lp_solves": {
+    "mean": 5.3116666666666665,
+    "std": 1.0806775138258817,
+    "min": 3.0,
+    "max": 9.0
+  },
+  "column_rounds": {
+    "mean": 4.3116666666666665,
+    "std": 1.0806775138258817,
+    "min": 2.0,
+    "max": 8.0
+  },
+  "final_edges_over_n": {
+    "mean": 6.475783333333333,
+    "std": 1.0438153028140988,
+    "min": 4.39,
+    "max": 11.01
+  },
+  "edges_added_total": {
+    "mean": 204.71333333333334,
+    "std": 36.21111002011522,
+    "min": 107.0,
+    "max": 319.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1095,
+  "starting_n_components": {
+    "mean": 2.0183333333333335,
+    "std": 0.8213792600795865,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "mean_frac_added_edges_used": 0.05726896412431939,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 6859,
+  "repair_steps": {
+    "mean": 49.83166666666666,
+    "std": 32.56664956499039,
+    "min": 1.0,
+    "max": 183.0
+  },
+  "edges_added_repair": {
+    "mean": 164.79833333333335,
+    "std": 98.33946815608788,
+    "min": 4.0,
+    "max": 538.0
+  },
+  "n_matching_calls": {
+    "mean": 50.83166666666666,
+    "std": 32.56664956499039,
+    "min": 2.0,
+    "max": 184.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 4.42865,
+    "std": 0.9907618335570528,
+    "min": 2.72,
+    "max": 8.22
+  },
+  "wall_time_sec": {
+    "mean": 0.06724120258169326,
+    "std": 0.02098517206069026,
+    "min": 0.02439024999330286,
+    "max": 0.1635871659964323
+  }
+}

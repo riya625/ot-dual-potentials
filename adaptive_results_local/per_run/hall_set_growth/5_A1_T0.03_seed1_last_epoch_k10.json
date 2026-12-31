@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 5,
+  "method": "ranking",
+  "label": "A1_T0.03_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.17166666666666666,
+  "n_lp_solves": {
+    "mean": 1.7,
+    "std": 0.6582805886043833,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "column_rounds": {
+    "mean": 0.7,
+    "std": 0.6582805886043833,
+    "min": 0.0,
+    "max": 3.0
+  },
+  "final_edges_over_n": {
+    "mean": 13.255333333333333,
+    "std": 0.43223399012828945,
+    "min": 12.53,
+    "max": 14.75
+  },
+  "edges_added_total": {
+    "mean": 7.35,
+    "std": 15.493358792291188,
+    "min": 0.0,
+    "max": 82.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 249,
+  "starting_n_components": {
+    "mean": 1.1883333333333332,
+    "std": 0.43150576151683334,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.16822197358319227,
+  "n_instances_with_edges_added": 359,
+  "total_edges_added_used_in_final_support": 219,
+  "repair_steps": {
+    "mean": 0.19666666666666666,
+    "std": 0.39747816152449045,
+    "min": 0.0,
+    "max": 1.0
+  },
+  "edges_added_repair": {
+    "mean": 18.82,
+    "std": 38.32363413526089,
+    "min": 0.0,
+    "max": 101.0
+  },
+  "n_matching_calls": {
+    "mean": 1.1966666666666668,
+    "std": 0.3974781615244904,
+    "min": 1.0,
+    "max": 2.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 13.181833333333334,
+    "std": 0.4136955066497849,
+    "min": 12.48,
+    "max": 14.39
+  },
+  "wall_time_sec": {
+    "mean": 0.018964287911658176,
+    "std": 0.00849880690557154,
+    "min": 0.008755833012401126,
+    "max": 0.09987541599548422
+  }
+}

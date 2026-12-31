@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 64,
+  "method": "baseline",
+  "label": "baseline_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 1,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 6.861666666666666,
+    "std": 1.9215958356417084,
+    "min": 3.0,
+    "max": 17.0
+  },
+  "column_rounds": {
+    "mean": 5.861666666666666,
+    "std": 1.9215958356417084,
+    "min": 2.0,
+    "max": 16.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.350883333333332,
+    "std": 1.4005227784850753,
+    "min": 4.95,
+    "max": 13.64
+  },
+  "edges_added_total": {
+    "mean": 210.09166666666667,
+    "std": 55.57010524753595,
+    "min": 80.0,
+    "max": 486.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 2009,
+  "starting_n_components": {
+    "mean": 46.49666666666667,
+    "std": 3.859186730675548,
+    "min": 34.0,
+    "max": 59.0
+  },
+  "mean_frac_added_edges_used": 0.06074689709928208,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 7328,
+  "repair_steps": {
+    "mean": 5.315,
+    "std": 1.1383211321942506,
+    "min": 2.0,
+    "max": 9.0
+  },
+  "edges_added_repair": {
+    "mean": 471.49333333333334,
+    "std": 127.88887085625899,
+    "min": 142.0,
+    "max": 918.0
+  },
+  "n_matching_calls": {
+    "mean": 6.315,
+    "std": 1.1383211321942506,
+    "min": 3.0,
+    "max": 10.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.2499666666666664,
+    "std": 1.2842478987935138,
+    "min": 3.0,
+    "max": 10.72
+  },
+  "wall_time_sec": {
+    "mean": 0.08853475534541455,
+    "std": 0.029931359061330157,
+    "min": 0.038323374988976866,
+    "max": 0.23120450001442805
+  }
+}

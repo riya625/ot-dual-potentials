@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 5,
+  "method": "oracle",
+  "label": "u_star_oracle",
+  "checkpoint": "n/a",
+  "score_source": "r_ustar",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.011666666666666667,
+  "n_lp_solves": {
+    "mean": 1.1366666666666667,
+    "std": 0.34831339655864835,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "column_rounds": {
+    "mean": 0.13666666666666666,
+    "std": 0.34831339655864835,
+    "min": 0.0,
+    "max": 2.0
+  },
+  "final_edges_over_n": {
+    "mean": 12.747349999999999,
+    "std": 0.17010529337246783,
+    "min": 12.29,
+    "max": 13.46
+  },
+  "edges_added_total": {
+    "mean": 2.9816666666666665,
+    "std": 11.360809708036758,
+    "min": 0.0,
+    "max": 73.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 82,
+  "starting_n_components": {
+    "mean": 1.015,
+    "std": 0.14642973286415117,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.0,
+  "n_instances_with_edges_added": 81,
+  "total_edges_added_used_in_final_support": 0,
+  "repair_steps": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0
+  },
+  "edges_added_repair": {
+    "mean": 0.0,
+    "std": 0.0,
+    "min": 0.0,
+    "max": 0.0
+  },
+  "n_matching_calls": {
+    "mean": 1.0,
+    "std": 0.0,
+    "min": 1.0,
+    "max": 1.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 12.717533333333334,
+    "std": 0.13822897268260692,
+    "min": 12.29,
+    "max": 13.1
+  },
+  "wall_time_sec": {
+    "mean": 0.012545010088263855,
+    "std": 0.0036165091238670277,
+    "min": 0.008634167010313831,
+    "max": 0.029811542000970803
+  }
+}

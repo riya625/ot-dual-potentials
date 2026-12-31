@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 32,
+  "method": "baseline",
+  "label": "baseline_seed0",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.495,
+  "n_lp_solves": {
+    "mean": 5.028333333333333,
+    "std": 1.3518618847928052,
+    "min": 2.0,
+    "max": 10.0
+  },
+  "column_rounds": {
+    "mean": 4.028333333333333,
+    "std": 1.3518618847928052,
+    "min": 1.0,
+    "max": 9.0
+  },
+  "final_edges_over_n": {
+    "mean": 9.820633333333333,
+    "std": 1.1212034898070713,
+    "min": 7.53,
+    "max": 13.17
+  },
+  "edges_added_total": {
+    "mean": 84.92333333333333,
+    "std": 39.212465563332735,
+    "min": 15.0,
+    "max": 249.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1344,
+  "starting_n_components": {
+    "mean": 1.57,
+    "std": 0.6285698051927089,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.09950559129430858,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 4711,
+  "repair_steps": {
+    "mean": 1.3116666666666668,
+    "std": 0.728832780699539,
+    "min": 0.0,
+    "max": 4.0
+  },
+  "edges_added_repair": {
+    "mean": 123.915,
+    "std": 73.84983259967487,
+    "min": 0.0,
+    "max": 344.0
+  },
+  "n_matching_calls": {
+    "mean": 2.3116666666666665,
+    "std": 0.728832780699539,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 8.971400000000001,
+    "std": 0.9113974837211991,
+    "min": 7.24,
+    "max": 11.86
+  },
+  "wall_time_sec": {
+    "mean": 0.05571543885511346,
+    "std": 0.017358118383991022,
+    "min": 0.01678783301031217,
+    "max": 0.13687179199769162
+  }
+}

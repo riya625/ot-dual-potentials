@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 128,
+  "method": "ranking",
+  "label": "A1_T0.01_seed0",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.155,
+  "n_lp_solves": {
+    "mean": 5.046666666666667,
+    "std": 1.4298562476308199,
+    "min": 2.0,
+    "max": 10.0
+  },
+  "column_rounds": {
+    "mean": 4.046666666666667,
+    "std": 1.4298562476308199,
+    "min": 1.0,
+    "max": 9.0
+  },
+  "final_edges_over_n": {
+    "mean": 10.479116666666668,
+    "std": 1.7303467050629542,
+    "min": 7.26,
+    "max": 19.83
+  },
+  "edges_added_total": {
+    "mean": 113.12666666666667,
+    "std": 41.97186306192386,
+    "min": 9.0,
+    "max": 277.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1219,
+  "starting_n_components": {
+    "mean": 1.1666666666666667,
+    "std": 0.4027681991198191,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.07554262131222264,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 4900,
+  "repair_steps": {
+    "mean": 41.73,
+    "std": 27.37042990771854,
+    "min": 0.0,
+    "max": 144.0
+  },
+  "edges_added_repair": {
+    "mean": 184.25,
+    "std": 133.9374263104479,
+    "min": 0.0,
+    "max": 951.0
+  },
+  "n_matching_calls": {
+    "mean": 42.73,
+    "std": 27.37042990771854,
+    "min": 1.0,
+    "max": 145.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 9.347850000000001,
+    "std": 1.445893453024807,
+    "min": 7.06,
+    "max": 18.06
+  },
+  "wall_time_sec": {
+    "mean": 0.07591298771350315,
+    "std": 0.02406079316269983,
+    "min": 0.023837500004447065,
+    "max": 0.16544729098677635
+  }
+}

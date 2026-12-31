@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 64,
+  "method": "baseline",
+  "label": "baseline_seed2",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 4.531666666666666,
+    "std": 1.3312890578516583,
+    "min": 2.0,
+    "max": 10.0
+  },
+  "column_rounds": {
+    "mean": 3.5316666666666667,
+    "std": 1.3312890578516583,
+    "min": 1.0,
+    "max": 9.0
+  },
+  "final_edges_over_n": {
+    "mean": 9.846116666666667,
+    "std": 1.1401723932760734,
+    "min": 7.21,
+    "max": 14.28
+  },
+  "edges_added_total": {
+    "mean": 63.38666666666666,
+    "std": 37.94233109455571,
+    "min": 6.0,
+    "max": 196.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1151,
+  "starting_n_components": {
+    "mean": 3.0,
+    "std": 0.0,
+    "min": 3.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.09574059228770866,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 3094,
+  "repair_steps": {
+    "mean": 2.0233333333333334,
+    "std": 0.8383250496608632,
+    "min": 0.0,
+    "max": 5.0
+  },
+  "edges_added_repair": {
+    "mean": 200.44666666666666,
+    "std": 87.77889166663147,
+    "min": 0.0,
+    "max": 516.0
+  },
+  "n_matching_calls": {
+    "mean": 3.0233333333333334,
+    "std": 0.8383250496608632,
+    "min": 1.0,
+    "max": 6.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 9.212250000000001,
+    "std": 0.9072135567219,
+    "min": 7.09,
+    "max": 12.47
+  },
+  "wall_time_sec": {
+    "mean": 0.057259095618719585,
+    "std": 0.02157081866929542,
+    "min": 0.018184125001425855,
+    "max": 0.15653187500720378
+  }
+}

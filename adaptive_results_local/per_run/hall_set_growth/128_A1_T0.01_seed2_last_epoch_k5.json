@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 128,
+  "method": "ranking",
+  "label": "A1_T0.01_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.24666666666666667,
+  "n_lp_solves": {
+    "mean": 4.851666666666667,
+    "std": 1.4932059097421524,
+    "min": 2.0,
+    "max": 10.0
+  },
+  "column_rounds": {
+    "mean": 3.8516666666666666,
+    "std": 1.4932059097421524,
+    "min": 1.0,
+    "max": 9.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.916699999999999,
+    "std": 0.8470506340630805,
+    "min": 7.11,
+    "max": 13.73
+  },
+  "edges_added_total": {
+    "mean": 64.465,
+    "std": 34.49529593533975,
+    "min": 6.0,
+    "max": 204.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1385,
+  "starting_n_components": {
+    "mean": 1.2766666666666666,
+    "std": 0.5100217860270503,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.0951642991400058,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 3387,
+  "repair_steps": {
+    "mean": 0.9516666666666667,
+    "std": 0.6292831018088935,
+    "min": 0.0,
+    "max": 4.0
+  },
+  "edges_added_repair": {
+    "mean": 86.335,
+    "std": 60.10897970908063,
+    "min": 0.0,
+    "max": 405.0
+  },
+  "n_matching_calls": {
+    "mean": 1.9516666666666667,
+    "std": 0.6292831018088935,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 8.27205,
+    "std": 0.6952411793759056,
+    "min": 6.99,
+    "max": 12.02
+  },
+  "wall_time_sec": {
+    "mean": 0.05385864061065755,
+    "std": 0.01814870321569083,
+    "min": 0.01792091601237189,
+    "max": 0.14996520899876487
+  }
+}

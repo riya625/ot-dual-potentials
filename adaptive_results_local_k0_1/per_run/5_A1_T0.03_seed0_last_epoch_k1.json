@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 5,
+  "method": "ranking",
+  "label": "A1_T0.03_seed0",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 1,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 5.368333333333333,
+    "std": 1.1701839836348622,
+    "min": 3.0,
+    "max": 12.0
+  },
+  "column_rounds": {
+    "mean": 4.368333333333333,
+    "std": 1.1701839836348622,
+    "min": 2.0,
+    "max": 11.0
+  },
+  "final_edges_over_n": {
+    "mean": 6.2222,
+    "std": 0.6778538387194297,
+    "min": 4.13,
+    "max": 8.52
+  },
+  "edges_added_total": {
+    "mean": 181.93333333333334,
+    "std": 58.518477613675344,
+    "min": 51.0,
+    "max": 417.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1254,
+  "starting_n_components": {
+    "mean": 58.09,
+    "std": 3.780462934615283,
+    "min": 46.0,
+    "max": 68.0
+  },
+  "mean_frac_added_edges_used": 0.05073424522799519,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 5042,
+  "repair_steps": {
+    "mean": 4.09,
+    "std": 0.8516063253248729,
+    "min": 2.0,
+    "max": 7.0
+  },
+  "edges_added_repair": {
+    "mean": 298.37666666666667,
+    "std": 74.78833324047868,
+    "min": 121.0,
+    "max": 593.0
+  },
+  "n_matching_calls": {
+    "mean": 5.09,
+    "std": 0.8516063253248729,
+    "min": 3.0,
+    "max": 8.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 4.402866666666666,
+    "std": 0.7510005207869181,
+    "min": 2.65,
+    "max": 7.38
+  },
+  "wall_time_sec": {
+    "mean": 0.050465027710694506,
+    "std": 0.014293228404253304,
+    "min": 0.023888625000836328,
+    "max": 0.1613532499759458
+  }
+}

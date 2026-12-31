@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 32,
+  "method": "ranking",
+  "label": "A1_T0.02_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 1,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 6.821666666666666,
+    "std": 1.9714285570508394,
+    "min": 3.0,
+    "max": 16.0
+  },
+  "column_rounds": {
+    "mean": 5.821666666666666,
+    "std": 1.9714285570508394,
+    "min": 2.0,
+    "max": 15.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.270516666666666,
+    "std": 1.3962223675769638,
+    "min": 5.44,
+    "max": 14.13
+  },
+  "edges_added_total": {
+    "mean": 203.885,
+    "std": 53.50141843914047,
+    "min": 83.0,
+    "max": 369.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 2001,
+  "starting_n_components": {
+    "mean": 48.74666666666667,
+    "std": 3.912265612432549,
+    "min": 37.0,
+    "max": 60.0
+  },
+  "mean_frac_added_edges_used": 0.05911385995870842,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 6951,
+  "repair_steps": {
+    "mean": 5.335,
+    "std": 1.1384675372329829,
+    "min": 2.0,
+    "max": 9.0
+  },
+  "edges_added_repair": {
+    "mean": 471.91333333333336,
+    "std": 129.80139632873326,
+    "min": 131.0,
+    "max": 912.0
+  },
+  "n_matching_calls": {
+    "mean": 6.335,
+    "std": 1.1384675372329829,
+    "min": 3.0,
+    "max": 10.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.2316666666666665,
+    "std": 1.3014020217527795,
+    "min": 2.81,
+    "max": 10.62
+  },
+  "wall_time_sec": {
+    "mean": 0.08306511852274222,
+    "std": 0.02708852961939511,
+    "min": 0.03350729201338254,
+    "max": 0.22601420801947825
+  }
+}

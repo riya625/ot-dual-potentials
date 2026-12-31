@@ -1,0 +1,10 @@
+{
+  "n": 500,
+  "num_instances": 100,
+  "seed": 10500,
+  "separation_scale": 1.0,
+  "generation_time_sec": 5.2552876669797115,
+  "ground_truth_solve_total_sec": 4.364897667022888,
+  "ground_truth_solve_mean_sec": 0.043311612011748366,
+  "ground_truth_solve_median_sec": 0.04163356250501238
+}

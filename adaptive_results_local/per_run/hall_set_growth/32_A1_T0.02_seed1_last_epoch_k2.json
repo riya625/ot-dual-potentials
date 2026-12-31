@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 32,
+  "method": "ranking",
+  "label": "A1_T0.02_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 6.33,
+    "std": 1.7891618149289907,
+    "min": 3.0,
+    "max": 14.0
+  },
+  "column_rounds": {
+    "mean": 5.33,
+    "std": 1.7891618149289907,
+    "min": 2.0,
+    "max": 13.0
+  },
+  "final_edges_over_n": {
+    "mean": 7.7338499999999994,
+    "std": 1.429898485033116,
+    "min": 4.64,
+    "max": 13.33
+  },
+  "edges_added_total": {
+    "mean": 171.77666666666667,
+    "std": 48.84826972939324,
+    "min": 76.0,
+    "max": 335.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1821,
+  "starting_n_components": {
+    "mean": 3.0033333333333334,
+    "std": 0.05763872155263526,
+    "min": 3.0,
+    "max": 4.0
+  },
+  "mean_frac_added_edges_used": 0.06682212585882186,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 6719,
+  "repair_steps": {
+    "mean": 3.3383333333333334,
+    "std": 1.1749598101873764,
+    "min": 1.0,
+    "max": 7.0
+  },
+  "edges_added_repair": {
+    "mean": 303.45166666666665,
+    "std": 123.2465996713725,
+    "min": 45.0,
+    "max": 759.0
+  },
+  "n_matching_calls": {
+    "mean": 4.338333333333333,
+    "std": 1.1749598101873764,
+    "min": 2.0,
+    "max": 8.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.0160833333333334,
+    "std": 1.2426070013170787,
+    "min": 3.34,
+    "max": 10.59
+  },
+  "wall_time_sec": {
+    "mean": 0.07319771764183922,
+    "std": 0.02418081512909834,
+    "min": 0.026027332991361618,
+    "max": 0.18998608300171327
+  }
+}

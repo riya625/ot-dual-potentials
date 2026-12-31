@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 5,
+  "method": "ranking",
+  "label": "A1_T0.03_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.14,
+  "n_lp_solves": {
+    "mean": 1.96,
+    "std": 0.72,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "column_rounds": {
+    "mean": 0.96,
+    "std": 0.72,
+    "min": 0.0,
+    "max": 4.0
+  },
+  "final_edges_over_n": {
+    "mean": 13.167216666666667,
+    "std": 0.49423181442405034,
+    "min": 12.42,
+    "max": 15.32
+  },
+  "edges_added_total": {
+    "mean": 19.17,
+    "std": 27.43047757513529,
+    "min": 0.0,
+    "max": 117.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 324,
+  "starting_n_components": {
+    "mean": 1.1516666666666666,
+    "std": 0.38986821135124905,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.08190436986653407,
+  "n_instances_with_edges_added": 446,
+  "total_edges_added_used_in_final_support": 329,
+  "repair_steps": {
+    "mean": 4.378333333333333,
+    "std": 11.773353977898095,
+    "min": 0.0,
+    "max": 94.0
+  },
+  "edges_added_repair": {
+    "mean": 10.393333333333333,
+    "std": 28.3027434869641,
+    "min": 0.0,
+    "max": 188.0
+  },
+  "n_matching_calls": {
+    "mean": 5.378333333333333,
+    "std": 11.773353977898095,
+    "min": 1.0,
+    "max": 95.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 12.975516666666666,
+    "std": 0.3168055129816329,
+    "min": 12.41,
+    "max": 14.67
+  },
+  "wall_time_sec": {
+    "mean": 0.02437167378673621,
+    "std": 0.012431080185805205,
+    "min": 0.009028832995682023,
+    "max": 0.08558304200414568
+  }
+}

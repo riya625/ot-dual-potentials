@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 32,
+  "method": "ranking",
+  "label": "A1_T0.02_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.155,
+  "n_lp_solves": {
+    "mean": 3.015,
+    "std": 0.9788300839948337,
+    "min": 1.0,
+    "max": 8.0
+  },
+  "column_rounds": {
+    "mean": 2.015,
+    "std": 0.9788300839948337,
+    "min": 0.0,
+    "max": 7.0
+  },
+  "final_edges_over_n": {
+    "mean": 14.796116666666666,
+    "std": 1.1766162301513419,
+    "min": 13.12,
+    "max": 19.12
+  },
+  "edges_added_total": {
+    "mean": 56.29666666666667,
+    "std": 43.70764985166276,
+    "min": 0.0,
+    "max": 183.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 537,
+  "starting_n_components": {
+    "mean": 1.17,
+    "std": 0.4136423575989287,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.07658480735758214,
+  "n_instances_with_edges_added": 583,
+  "total_edges_added_used_in_final_support": 1418,
+  "repair_steps": {
+    "mean": 19.616666666666667,
+    "std": 22.480726312900913,
+    "min": 0.0,
+    "max": 100.0
+  },
+  "edges_added_repair": {
+    "mean": 64.64333333333333,
+    "std": 78.24793579101978,
+    "min": 0.0,
+    "max": 356.0
+  },
+  "n_matching_calls": {
+    "mean": 20.616666666666667,
+    "std": 22.480726312900913,
+    "min": 1.0,
+    "max": 101.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 14.233149999999998,
+    "std": 0.8309411797273418,
+    "min": 13.1,
+    "max": 17.41
+  },
+  "wall_time_sec": {
+    "mean": 0.050389572991698516,
+    "std": 0.02222136999683794,
+    "min": 0.010274375003064051,
+    "max": 0.15470712500973605
+  }
+}

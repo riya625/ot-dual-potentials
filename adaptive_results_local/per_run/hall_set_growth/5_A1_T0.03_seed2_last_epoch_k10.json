@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 5,
+  "method": "ranking",
+  "label": "A1_T0.03_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.14,
+  "n_lp_solves": {
+    "mean": 1.8633333333333333,
+    "std": 0.7009438081773903,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "column_rounds": {
+    "mean": 0.8633333333333333,
+    "std": 0.7009438081773903,
+    "min": 0.0,
+    "max": 3.0
+  },
+  "final_edges_over_n": {
+    "mean": 13.142366666666668,
+    "std": 0.4154367969044415,
+    "min": 12.42,
+    "max": 15.1
+  },
+  "edges_added_total": {
+    "mean": 12.14,
+    "std": 21.110907133517497,
+    "min": 0.0,
+    "max": 105.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 338,
+  "starting_n_components": {
+    "mean": 1.1516666666666666,
+    "std": 0.38986821135124905,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.10177203371826286,
+  "n_instances_with_edges_added": 414,
+  "total_edges_added_used_in_final_support": 219,
+  "repair_steps": {
+    "mean": 0.155,
+    "std": 0.3710008984715086,
+    "min": 0.0,
+    "max": 2.0
+  },
+  "edges_added_repair": {
+    "mean": 14.938333333333333,
+    "std": 36.0460057503679,
+    "min": 0.0,
+    "max": 202.0
+  },
+  "n_matching_calls": {
+    "mean": 1.155,
+    "std": 0.3710008984715086,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 13.020966666666666,
+    "std": 0.3850464026870297,
+    "min": 12.41,
+    "max": 15.0
+  },
+  "wall_time_sec": {
+    "mean": 0.019645189327008362,
+    "std": 0.007387725260697165,
+    "min": 0.008584750001318753,
+    "max": 0.04867220799496863
+  }
+}

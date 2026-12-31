@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 32,
+  "method": "ranking",
+  "label": "A1_T0.02_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.5,
+  "n_lp_solves": {
+    "mean": 6.858333333333333,
+    "std": 1.7544981872002288,
+    "min": 4.0,
+    "max": 16.0
+  },
+  "column_rounds": {
+    "mean": 5.858333333333333,
+    "std": 1.7544981872002288,
+    "min": 3.0,
+    "max": 15.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.481183333333334,
+    "std": 1.3696373363250418,
+    "min": 5.22,
+    "max": 13.24
+  },
+  "edges_added_total": {
+    "mean": 240.19833333333332,
+    "std": 38.13570938838762,
+    "min": 143.0,
+    "max": 359.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1908,
+  "starting_n_components": {
+    "mean": 1.6,
+    "std": 0.6733003292241385,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "mean_frac_added_edges_used": 0.06006041800850101,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 8513,
+  "repair_steps": {
+    "mean": 61.778333333333336,
+    "std": 25.52298044029254,
+    "min": 3.0,
+    "max": 155.0
+  },
+  "edges_added_repair": {
+    "mean": 304.38666666666666,
+    "std": 125.42078704195019,
+    "min": 8.0,
+    "max": 762.0
+  },
+  "n_matching_calls": {
+    "mean": 62.778333333333336,
+    "std": 25.52298044029254,
+    "min": 4.0,
+    "max": 156.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.0792,
+    "std": 1.2741762149195324,
+    "min": 2.98,
+    "max": 10.83
+  },
+  "wall_time_sec": {
+    "mean": 0.09447358018318482,
+    "std": 0.025194360227566777,
+    "min": 0.04230845900019631,
+    "max": 0.2183494999917457
+  }
+}

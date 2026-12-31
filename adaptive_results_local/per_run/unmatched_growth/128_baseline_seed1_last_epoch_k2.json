@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 128,
+  "method": "baseline",
+  "label": "baseline_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.645,
+  "n_lp_solves": {
+    "mean": 7.0183333333333335,
+    "std": 1.7285824314224134,
+    "min": 4.0,
+    "max": 13.0
+  },
+  "column_rounds": {
+    "mean": 6.0183333333333335,
+    "std": 1.7285824314224134,
+    "min": 3.0,
+    "max": 12.0
+  },
+  "final_edges_over_n": {
+    "mean": 11.09455,
+    "std": 2.3493937084916183,
+    "min": 5.58,
+    "max": 19.65
+  },
+  "edges_added_total": {
+    "mean": 262.4583333333333,
+    "std": 37.00673268324142,
+    "min": 161.0,
+    "max": 397.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1808,
+  "starting_n_components": {
+    "mean": 1.7666666666666666,
+    "std": 0.6497862896539309,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.07720640274731046,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 12004,
+  "repair_steps": {
+    "mean": 62.0,
+    "std": 27.49533293730653,
+    "min": 4.0,
+    "max": 182.0
+  },
+  "edges_added_repair": {
+    "mean": 510.6066666666667,
+    "std": 219.92718178726543,
+    "min": 24.0,
+    "max": 1340.0
+  },
+  "n_matching_calls": {
+    "mean": 63.0,
+    "std": 27.49533293730653,
+    "min": 5.0,
+    "max": 183.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 8.469966666666668,
+    "std": 2.2787067967501997,
+    "min": 3.41,
+    "max": 17.01
+  },
+  "wall_time_sec": {
+    "mean": 0.10625793916997887,
+    "std": 0.026378331456762886,
+    "min": 0.041298416996141896,
+    "max": 0.2558825000014622
+  }
+}

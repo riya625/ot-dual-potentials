@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 64,
+  "method": "ranking",
+  "label": "A1_T0.02_seed1",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0016666666666666668,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 0.9983333333333333,
+  "n_any_solve_not_optimal": 1,
+  "frac_starting_disconnected": 0.36333333333333334,
+  "n_lp_solves": {
+    "mean": 6.708333333333333,
+    "std": 1.644160542309932,
+    "min": 1.0,
+    "max": 13.0
+  },
+  "column_rounds": {
+    "mean": 5.708333333333333,
+    "std": 1.644160542309932,
+    "min": 0.0,
+    "max": 12.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.241816666666667,
+    "std": 1.3710901501076513,
+    "min": 5.26,
+    "max": 15.16
+  },
+  "edges_added_total": {
+    "mean": 243.21333333333334,
+    "std": 39.64640995376785,
+    "min": 0.0,
+    "max": 383.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1743,
+  "starting_n_components": {
+    "mean": 1.4233333333333333,
+    "std": 0.6061811243807873,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "mean_frac_added_edges_used": 0.06422474272952422,
+  "n_instances_with_edges_added": 599,
+  "total_edges_added_used_in_final_support": 9198,
+  "repair_steps": {
+    "mean": 55.41833333333334,
+    "std": 29.97938175739379,
+    "min": 3.0,
+    "max": 200.0
+  },
+  "edges_added_repair": {
+    "mean": 270.1333333333333,
+    "std": 131.3365481840028,
+    "min": 16.0,
+    "max": 949.0
+  },
+  "n_matching_calls": {
+    "mean": 56.41833333333334,
+    "std": 29.97938175739379,
+    "min": 4.0,
+    "max": 201.0
+  },
+  "frac_repair_capped": 0.0016666666666666668,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 5.809683333333334,
+    "std": 1.349560323360497,
+    "min": 3.14,
+    "max": 12.87
+  },
+  "wall_time_sec": {
+    "mean": 0.08959084813856559,
+    "std": 0.022501475098113195,
+    "min": 0.03556154199759476,
+    "max": 0.16741908399853855
+  }
+}

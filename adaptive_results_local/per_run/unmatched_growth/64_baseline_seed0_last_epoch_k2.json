@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 64,
+  "method": "baseline",
+  "label": "baseline_seed0",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.555,
+  "n_lp_solves": {
+    "mean": 6.7316666666666665,
+    "std": 1.6541857681516776,
+    "min": 3.0,
+    "max": 13.0
+  },
+  "column_rounds": {
+    "mean": 5.7316666666666665,
+    "std": 1.6541857681516776,
+    "min": 2.0,
+    "max": 12.0
+  },
+  "final_edges_over_n": {
+    "mean": 9.7636,
+    "std": 2.0398165865260207,
+    "min": 5.57,
+    "max": 15.93
+  },
+  "edges_added_total": {
+    "mean": 244.855,
+    "std": 37.77058787381173,
+    "min": 144.0,
+    "max": 355.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1695,
+  "starting_n_components": {
+    "mean": 1.6216666666666666,
+    "std": 0.6098064355915644,
+    "min": 1.0,
+    "max": 4.0
+  },
+  "mean_frac_added_edges_used": 0.0724706055188517,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 10456,
+  "repair_steps": {
+    "mean": 57.52,
+    "std": 28.966065202808153,
+    "min": 3.0,
+    "max": 198.0
+  },
+  "edges_added_repair": {
+    "mean": 409.5183333333333,
+    "std": 192.91520502686032,
+    "min": 22.0,
+    "max": 1017.0
+  },
+  "n_matching_calls": {
+    "mean": 58.52,
+    "std": 28.966065202808153,
+    "min": 4.0,
+    "max": 199.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 7.315050000000001,
+    "std": 1.9845315981779346,
+    "min": 3.23,
+    "max": 13.5
+  },
+  "wall_time_sec": {
+    "mean": 0.09824423646168726,
+    "std": 0.026603230294230687,
+    "min": 0.030800375010585412,
+    "max": 0.22731379099423066
+  }
+}

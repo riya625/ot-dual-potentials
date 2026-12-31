@@ -89,6 +89,55 @@ def build_sparse_graph(r_hat, method="topk", k=None, epsilon=None):
     )
 
 
+def compute_k_req(r_hat, true_support):
+    """Smallest k such that topk_bidirectional(r_hat, k) contains every edge
+    in true_support (boolean mask) -- added for run_loss_study.py.
+
+    An edge (i, j) is kept by topk_bidirectional at threshold k iff its
+    row-rank (1-indexed, ascending by r_hat) is <= k OR its column-rank is
+    <= k, i.e. iff k >= min(row_rank, col_rank). So the smallest k covering
+    ALL true edges simultaneously is the max over true edges of
+    min(row_rank, col_rank). Ranks computed via the standard
+    argsort(argsort(.)) trick -- fully vectorized, no k actually swept.
+
+    r_hat: (n, m). true_support: (n, m) boolean. Returns an int (0 if
+    true_support is empty).
+    """
+    row_rank, col_rank, needed = bidirectional_ranks(r_hat)
+    true_vals = needed[np.asarray(true_support)]
+    return int(true_vals.max()) if true_vals.size else 0
+
+
+def bidirectional_ranks(r_hat):
+    """Per-edge row rank, column rank, and bidirectional rank (min of the
+    two), all 1-indexed ascending by r_hat. compute_k_req's `needed` matrix,
+    factored out so other code (e.g. run_loss_study.py's diagnostics) can
+    get at row_rank/col_rank individually, not just their min."""
+    r_hat = np.asarray(r_hat)
+    row_rank = np.argsort(np.argsort(r_hat, axis=1), axis=1) + 1
+    col_rank = np.argsort(np.argsort(r_hat, axis=0), axis=0) + 1
+    return row_rank, col_rank, np.minimum(row_rank, col_rank)
+
+
+def compute_v_hat_torch(u_hat, C):
+    """Differentiable, batched c-transform (torch). Added for
+    run_loss_study.py, where v_hat/r_hat must be computed inside the
+    training forward pass so gradients flow back through them to u_hat.
+    Numerically/semantically identical to compute_v_hat, just torch+batched.
+
+    u_hat: (..., n). C: (..., n, m). returns: (..., m).
+    """
+    return (C - u_hat.unsqueeze(-1)).min(dim=-2).values
+
+
+def compute_reduced_costs_torch(u_hat, v_hat, C):
+    """Differentiable, batched reduced costs (torch). See compute_v_hat_torch.
+
+    u_hat: (..., n). v_hat: (..., m). C: (..., n, m). returns: (..., n, m).
+    """
+    return C - u_hat.unsqueeze(-1) - v_hat.unsqueeze(-2)
+
+
 if __name__ == "__main__":
     # Smoke test: one test instance, load the trained model, build candidate
     # graphs at a few k values, report sparsity (density / out-degree) and

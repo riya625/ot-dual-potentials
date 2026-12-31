@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 32,
+  "method": "ranking",
+  "label": "A1_T0.02_seed1",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.9916666666666667,
+  "n_lp_solves": {
+    "mean": 3.785,
+    "std": 1.046633492043259,
+    "min": 1.0,
+    "max": 8.0
+  },
+  "column_rounds": {
+    "mean": 2.785,
+    "std": 1.046633492043259,
+    "min": 0.0,
+    "max": 7.0
+  },
+  "final_edges_over_n": {
+    "mean": 17.252383333333334,
+    "std": 1.890758618400444,
+    "min": 13.23,
+    "max": 24.27
+  },
+  "edges_added_total": {
+    "mean": 109.51333333333334,
+    "std": 44.71028765532852,
+    "min": 0.0,
+    "max": 307.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 367,
+  "starting_n_components": {
+    "mean": 2.368333333333333,
+    "std": 0.49933010679865436,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.056290160602712726,
+  "n_instances_with_edges_added": 599,
+  "total_edges_added_used_in_final_support": 3581,
+  "repair_steps": {
+    "mean": 31.038333333333334,
+    "std": 9.440525968162767,
+    "min": 0.0,
+    "max": 71.0
+  },
+  "edges_added_repair": {
+    "mean": 255.32,
+    "std": 146.32039365720692,
+    "min": 0.0,
+    "max": 834.0
+  },
+  "n_matching_calls": {
+    "mean": 32.038333333333334,
+    "std": 9.440525968162767,
+    "min": 1.0,
+    "max": 72.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 16.15725,
+    "std": 1.5323793930246734,
+    "min": 13.22,
+    "max": 22.44
+  },
+  "wall_time_sec": {
+    "mean": 0.07654823465381924,
+    "std": 0.028140135591692265,
+    "min": 0.010777709001558833,
+    "max": 0.20794566700351425
+  }
+}

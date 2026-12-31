@@ -67,6 +67,27 @@ class DualPotentialTransformer(nn.Module):
         u_std_hat = self.head(out[:, :n, :]).squeeze(-1)  # (B, n), standardized
         return u_std_hat * self.u_std  # back to raw units
 
+    def forward_with_hidden(self, X, Y):
+        """Same computation as forward(), but also returns the encoder's
+        per-token hidden states for source and target separately (needed by
+        run_loss_study.py's pairwise head). Added for that study; forward()
+        itself is unchanged and does not call this.
+
+        returns: (u_hat (B,n), src_hidden (B,n,d_model), tgt_hidden (B,n,d_model))
+        """
+        n = X.shape[1]
+        Xn = (X - self.coord_mean) / self.coord_std
+        Yn = (Y - self.coord_mean) / self.coord_std
+        src = self.embed(Xn) + self.type_embed.weight[0]
+        tgt = self.embed(Yn) + self.type_embed.weight[1]
+        tokens = torch.cat([src, tgt], dim=1)
+        out = self.encoder(tokens)
+        src_hidden = out[:, :n, :]
+        tgt_hidden = out[:, n:, :]
+        u_std_hat = self.head(src_hidden).squeeze(-1)
+        u_hat = u_std_hat * self.u_std
+        return u_hat, src_hidden, tgt_hidden
+
 
 if __name__ == "__main__":
     torch.manual_seed(0)

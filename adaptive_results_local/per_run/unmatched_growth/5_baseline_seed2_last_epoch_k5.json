@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 5,
+  "method": "baseline",
+  "label": "baseline_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.26166666666666666,
+  "n_lp_solves": {
+    "mean": 3.705,
+    "std": 0.8914267590030416,
+    "min": 2.0,
+    "max": 7.0
+  },
+  "column_rounds": {
+    "mean": 2.705,
+    "std": 0.8914267590030416,
+    "min": 1.0,
+    "max": 6.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.516966666666667,
+    "std": 1.1891648885761057,
+    "min": 6.7,
+    "max": 13.13
+  },
+  "edges_added_total": {
+    "mean": 69.79,
+    "std": 38.49211044703404,
+    "min": 1.0,
+    "max": 182.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 667,
+  "starting_n_components": {
+    "mean": 1.3,
+    "std": 0.5354126134736337,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.08718662239201966,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 3061,
+  "repair_steps": {
+    "mean": 27.745,
+    "std": 29.321777600729916,
+    "min": 0.0,
+    "max": 129.0
+  },
+  "edges_added_repair": {
+    "mean": 77.27333333333333,
+    "std": 81.72142898625523,
+    "min": 0.0,
+    "max": 430.0
+  },
+  "n_matching_calls": {
+    "mean": 28.745,
+    "std": 29.321777600729916,
+    "min": 1.0,
+    "max": 130.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 7.819066666666666,
+    "std": 0.909737395564725,
+    "min": 6.58,
+    "max": 11.68
+  },
+  "wall_time_sec": {
+    "mean": 0.04741231206675972,
+    "std": 0.02016171616363351,
+    "min": 0.013723583004320972,
+    "max": 0.17216583399567753
+  }
+}

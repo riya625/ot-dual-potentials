@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 32,
+  "method": "baseline",
+  "label": "baseline_seed1",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 2,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.6516666666666666,
+  "n_lp_solves": {
+    "mean": 6.846666666666667,
+    "std": 1.7377635691377071,
+    "min": 4.0,
+    "max": 13.0
+  },
+  "column_rounds": {
+    "mean": 5.846666666666667,
+    "std": 1.7377635691377071,
+    "min": 3.0,
+    "max": 12.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.904233333333336,
+    "std": 1.5438811738242322,
+    "min": 5.39,
+    "max": 15.51
+  },
+  "edges_added_total": {
+    "mean": 243.94,
+    "std": 38.37129656396823,
+    "min": 140.0,
+    "max": 374.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1842,
+  "starting_n_components": {
+    "mean": 1.8033333333333332,
+    "std": 0.6792070540138864,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.0670322147662299,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 9683,
+  "repair_steps": {
+    "mean": 65.465,
+    "std": 31.852714824119257,
+    "min": 3.0,
+    "max": 177.0
+  },
+  "edges_added_repair": {
+    "mean": 328.595,
+    "std": 144.54665097584703,
+    "min": 32.0,
+    "max": 956.0
+  },
+  "n_matching_calls": {
+    "mean": 66.465,
+    "std": 31.852714824119257,
+    "min": 4.0,
+    "max": 178.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.464833333333334,
+    "std": 1.4821166077231875,
+    "min": 3.35,
+    "max": 12.89
+  },
+  "wall_time_sec": {
+    "mean": 0.10483518061790771,
+    "std": 0.029166118765088064,
+    "min": 0.037700083004892804,
+    "max": 0.24785304100078065
+  }
+}

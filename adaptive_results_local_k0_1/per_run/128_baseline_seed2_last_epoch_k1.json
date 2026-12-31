@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 128,
+  "method": "baseline",
+  "label": "baseline_seed2",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 1,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 6.925,
+    "std": 1.7086178624841777,
+    "min": 4.0,
+    "max": 14.0
+  },
+  "column_rounds": {
+    "mean": 5.925,
+    "std": 1.7086178624841777,
+    "min": 3.0,
+    "max": 13.0
+  },
+  "final_edges_over_n": {
+    "mean": 8.168116666666666,
+    "std": 1.1802611094113407,
+    "min": 5.17,
+    "max": 11.44
+  },
+  "edges_added_total": {
+    "mean": 208.98666666666668,
+    "std": 51.53021594710773,
+    "min": 91.0,
+    "max": 405.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1976,
+  "starting_n_components": {
+    "mean": 31.951666666666668,
+    "std": 6.8305195426279415,
+    "min": 15.0,
+    "max": 50.0
+  },
+  "mean_frac_added_edges_used": 0.07332610775798794,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 8801,
+  "repair_steps": {
+    "mean": 4.648333333333333,
+    "std": 0.9770690297460507,
+    "min": 2.0,
+    "max": 8.0
+  },
+  "edges_added_repair": {
+    "mean": 439.77666666666664,
+    "std": 120.95630115413124,
+    "min": 134.0,
+    "max": 800.0
+  },
+  "n_matching_calls": {
+    "mean": 5.648333333333333,
+    "std": 0.9770690297460507,
+    "min": 3.0,
+    "max": 9.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 6.07825,
+    "std": 1.2467046312178358,
+    "min": 2.95,
+    "max": 9.69
+  },
+  "wall_time_sec": {
+    "mean": 0.0808048079268095,
+    "std": 0.023026967601576295,
+    "min": 0.03714337502606213,
+    "max": 0.17534141699434258
+  }
+}

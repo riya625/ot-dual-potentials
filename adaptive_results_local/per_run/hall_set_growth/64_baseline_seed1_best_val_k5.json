@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 64,
+  "method": "baseline",
+  "label": "baseline_seed1",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.4116666666666667,
+  "n_lp_solves": {
+    "mean": 4.983333333333333,
+    "std": 1.4164705746639739,
+    "min": 3.0,
+    "max": 12.0
+  },
+  "column_rounds": {
+    "mean": 3.9833333333333334,
+    "std": 1.4164705746639739,
+    "min": 2.0,
+    "max": 11.0
+  },
+  "final_edges_over_n": {
+    "mean": 9.589983333333334,
+    "std": 1.0246788926564045,
+    "min": 7.12,
+    "max": 14.96
+  },
+  "edges_added_total": {
+    "mean": 79.86666666666666,
+    "std": 36.37800006719568,
+    "min": 7.0,
+    "max": 248.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1331,
+  "starting_n_components": {
+    "mean": 1.45,
+    "std": 0.5693563617512908,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.10128423720518732,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 4576,
+  "repair_steps": {
+    "mean": 1.2533333333333334,
+    "std": 0.7017755259973726,
+    "min": 0.0,
+    "max": 4.0
+  },
+  "edges_added_repair": {
+    "mean": 112.02666666666667,
+    "std": 70.01423156917615,
+    "min": 0.0,
+    "max": 468.0
+  },
+  "n_matching_calls": {
+    "mean": 2.2533333333333334,
+    "std": 0.7017755259973726,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 8.791316666666667,
+    "std": 0.8566759984900294,
+    "min": 7.05,
+    "max": 13.63
+  },
+  "wall_time_sec": {
+    "mean": 0.05710111965374381,
+    "std": 0.019607962018860215,
+    "min": 0.024955957997008227,
+    "max": 0.1690611250087386
+  }
+}

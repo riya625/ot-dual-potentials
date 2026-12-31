@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 64,
+  "method": "ranking",
+  "label": "A1_T0.02_seed2",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 10,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.17833333333333334,
+  "n_lp_solves": {
+    "mean": 2.9516666666666667,
+    "std": 1.0211091464132955,
+    "min": 1.0,
+    "max": 7.0
+  },
+  "column_rounds": {
+    "mean": 1.9516666666666667,
+    "std": 1.0211091464132955,
+    "min": 0.0,
+    "max": 6.0
+  },
+  "final_edges_over_n": {
+    "mean": 14.724633333333331,
+    "std": 1.0392891154801707,
+    "min": 13.17,
+    "max": 19.89
+  },
+  "edges_added_total": {
+    "mean": 44.06333333333333,
+    "std": 39.295750264995434,
+    "min": 0.0,
+    "max": 160.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 531,
+  "starting_n_components": {
+    "mean": 1.1933333333333334,
+    "std": 0.4312256434345661,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.0975522161762708,
+  "n_instances_with_edges_added": 580,
+  "total_edges_added_used_in_final_support": 1362,
+  "repair_steps": {
+    "mean": 13.355,
+    "std": 17.508730441316033,
+    "min": 0.0,
+    "max": 88.0
+  },
+  "edges_added_repair": {
+    "mean": 41.2,
+    "std": 58.90421603473445,
+    "min": 0.0,
+    "max": 418.0
+  },
+  "n_matching_calls": {
+    "mean": 14.355,
+    "std": 17.508730441316033,
+    "min": 1.0,
+    "max": 89.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 14.283999999999999,
+    "std": 0.7447467130955776,
+    "min": 13.16,
+    "max": 18.36
+  },
+  "wall_time_sec": {
+    "mean": 0.0476509866816923,
+    "std": 0.02236157138973713,
+    "min": 0.009824374996242113,
+    "max": 0.1941292919946136
+  }
+}

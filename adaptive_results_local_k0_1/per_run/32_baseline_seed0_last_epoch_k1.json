@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 32,
+  "method": "baseline",
+  "label": "baseline_seed0",
+  "checkpoint": "last_epoch",
+  "score_source": "r_hat",
+  "k0": 1,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 6.873333333333333,
+    "std": 1.817678617235609,
+    "min": 3.0,
+    "max": 15.0
+  },
+  "column_rounds": {
+    "mean": 5.873333333333333,
+    "std": 1.817678617235609,
+    "min": 2.0,
+    "max": 14.0
+  },
+  "final_edges_over_n": {
+    "mean": 7.498783333333334,
+    "std": 1.0461548736789512,
+    "min": 5.05,
+    "max": 11.31
+  },
+  "edges_added_total": {
+    "mean": 201.715,
+    "std": 54.1179924639979,
+    "min": 82.0,
+    "max": 444.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 1998,
+  "starting_n_components": {
+    "mean": 34.67166666666667,
+    "std": 6.221778729234555,
+    "min": 14.0,
+    "max": 51.0
+  },
+  "mean_frac_added_edges_used": 0.07056724514018371,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 8057,
+  "repair_steps": {
+    "mean": 4.248333333333333,
+    "std": 0.9380816714029871,
+    "min": 2.0,
+    "max": 7.0
+  },
+  "edges_added_repair": {
+    "mean": 382.835,
+    "std": 111.94725443261214,
+    "min": 137.0,
+    "max": 763.0
+  },
+  "n_matching_calls": {
+    "mean": 5.248333333333333,
+    "std": 0.9380816714029871,
+    "min": 3.0,
+    "max": 8.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 5.481633333333334,
+    "std": 1.1469752971281562,
+    "min": 2.95,
+    "max": 9.31
+  },
+  "wall_time_sec": {
+    "mean": 0.0740519939615236,
+    "std": 0.021739502053991368,
+    "min": 0.02935404097661376,
+    "max": 0.18495062500005588
+  }
+}

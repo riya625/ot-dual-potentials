@@ -1,0 +1,85 @@
+{
+  "variant": "hall_set_growth",
+  "dim": 5,
+  "method": "oracle",
+  "label": "u_star_oracle",
+  "checkpoint": "n/a",
+  "score_source": "r_ustar",
+  "k0": 1,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 0.9983333333333333,
+  "frac_support_match": 0.9983333333333333,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 1.0,
+  "n_lp_solves": {
+    "mean": 6.951666666666667,
+    "std": 1.4245457365615033,
+    "min": 4.0,
+    "max": 13.0
+  },
+  "column_rounds": {
+    "mean": 5.951666666666667,
+    "std": 1.4245457365615033,
+    "min": 3.0,
+    "max": 12.0
+  },
+  "final_edges_over_n": {
+    "mean": 5.7326,
+    "std": 0.7945666995287431,
+    "min": 3.61,
+    "max": 8.35
+  },
+  "edges_added_total": {
+    "mean": 364.60333333333335,
+    "std": 89.79778758719814,
+    "min": 152.0,
+    "max": 665.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 2894,
+  "starting_n_components": {
+    "mean": 72.56833333333333,
+    "std": 3.0092076291867196,
+    "min": 64.0,
+    "max": 81.0
+  },
+  "mean_frac_added_edges_used": 0.004913999250130461,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 997,
+  "repair_steps": {
+    "mean": 2.27,
+    "std": 0.6380438856379708,
+    "min": 1.0,
+    "max": 5.0
+  },
+  "edges_added_repair": {
+    "mean": 81.225,
+    "std": 30.527600216852946,
+    "min": 24.0,
+    "max": 275.0
+  },
+  "n_matching_calls": {
+    "mean": 3.27,
+    "std": 0.6380438856379708,
+    "min": 2.0,
+    "max": 6.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 2.0865666666666667,
+    "std": 0.30503149382026473,
+    "min": 1.5,
+    "max": 4.0
+  },
+  "wall_time_sec": {
+    "mean": 0.05325684232981682,
+    "std": 0.0164016304869273,
+    "min": 0.021512749983230606,
+    "max": 0.17307449999498203
+  }
+}

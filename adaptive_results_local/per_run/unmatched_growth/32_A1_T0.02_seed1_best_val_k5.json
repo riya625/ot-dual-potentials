@@ -1,0 +1,85 @@
+{
+  "variant": "unmatched_growth",
+  "dim": 32,
+  "method": "ranking",
+  "label": "A1_T0.02_seed1",
+  "checkpoint": "best_val",
+  "score_source": "r_hat",
+  "k0": 5,
+  "n_instances": 600,
+  "frac_certified": 1.0,
+  "frac_solver_failed": 0.0,
+  "frac_matches_pi_star": 1.0,
+  "frac_support_match": 1.0,
+  "frac_cost_match": 1.0,
+  "n_any_solve_not_optimal": 0,
+  "frac_starting_disconnected": 0.995,
+  "n_lp_solves": {
+    "mean": 4.821666666666666,
+    "std": 1.224689303002557,
+    "min": 2.0,
+    "max": 9.0
+  },
+  "column_rounds": {
+    "mean": 3.8216666666666668,
+    "std": 1.224689303002557,
+    "min": 1.0,
+    "max": 8.0
+  },
+  "final_edges_over_n": {
+    "mean": 12.352783333333333,
+    "std": 2.266418191711808,
+    "min": 7.23,
+    "max": 20.64
+  },
+  "edges_added_total": {
+    "mean": 131.075,
+    "std": 47.865986967086904,
+    "min": 14.0,
+    "max": 332.0
+  },
+  "total_m_scale_rounds": 0,
+  "total_edges_added_in_m_scale_rounds": 0,
+  "total_wasted_rounds": 921,
+  "starting_n_components": {
+    "mean": 2.3966666666666665,
+    "std": 0.49932176221573016,
+    "min": 1.0,
+    "max": 3.0
+  },
+  "mean_frac_added_edges_used": 0.061272197360529114,
+  "n_instances_with_edges_added": 600,
+  "total_edges_added_used_in_final_support": 4707,
+  "repair_steps": {
+    "mean": 47.55,
+    "std": 14.587923087266399,
+    "min": 0.0,
+    "max": 103.0
+  },
+  "edges_added_repair": {
+    "mean": 381.8233333333333,
+    "std": 186.07185562452898,
+    "min": 0.0,
+    "max": 1098.0
+  },
+  "n_matching_calls": {
+    "mean": 48.55,
+    "std": 14.587923087266399,
+    "min": 1.0,
+    "max": 104.0
+  },
+  "frac_repair_capped": 0.0,
+  "frac_repair_fallback_full_graph": 0.0,
+  "edges_after_repair_over_n": {
+    "mean": 11.042033333333332,
+    "std": 1.8948610852044596,
+    "min": 7.0,
+    "max": 18.47
+  },
+  "wall_time_sec": {
+    "mean": 0.0845324144497863,
+    "std": 0.025434510948662403,
+    "min": 0.030862625004374422,
+    "max": 0.20929583300312515
+  }
+}
